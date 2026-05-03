@@ -1,5 +1,6 @@
 <!-- meta:title Amazon Bedrock -->
 <!-- meta:description Deploy the Falcon MCP Server to Amazon Bedrock AgentCore. -->
+<!-- meta:section deployment -->
 <!-- meta:link-base /falcon-mcp/ -->
 
 The Falcon MCP Server is available on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-afoqfhvuepgne) for streamlined deployment to Amazon Bedrock AgentCore.
@@ -13,7 +14,7 @@ Create API credentials in your CrowdStrike console:
 1. Log into your CrowdStrike console
 2. Navigate to **Support > API Clients and Keys**
 3. Click **Add new API client**
-4. Configure scopes based on the modules you plan to use (see [API Credentials](getting-started/Credentials/))
+4. Configure scopes based on the modules you plan to use (see [API Credentials](Credentials))
 5. Note down your `FALCON_CLIENT_ID`, `FALCON_CLIENT_SECRET`, and `FALCON_BASE_URL`
 
 ### AWS VPC Requirements

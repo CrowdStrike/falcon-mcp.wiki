@@ -1,5 +1,6 @@
 <!-- meta:title E2E Testing -->
 <!-- meta:description Running end-to-end tests with a real LLM agent against the Falcon MCP Server. -->
+<!-- meta:section development -->
 
 End-to-end tests run a real LLM agent connected to the Falcon MCP Server to validate full tool-call workflows from natural language prompts.
 

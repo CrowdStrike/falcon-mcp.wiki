@@ -1,5 +1,6 @@
 <!-- meta:title Firewall Management -->
 <!-- meta:description Search and manage Falcon firewall rules and rule groups. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Search and manage Falcon firewall rules and rule groups.

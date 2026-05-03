@@ -1,12 +1,13 @@
 <!-- meta:title Installation -->
 <!-- meta:description Install the Falcon MCP Server using uv or pip. -->
+<!-- meta:section getting-started -->
 <!-- meta:link-base /falcon-mcp/ -->
 
 ## Prerequisites
 
 - Python 3.11 or higher
 - [`uv`](https://docs.astral.sh/uv/) or pip
-- CrowdStrike Falcon API credentials ([see API Credentials](getting-started/Credentials))
+- CrowdStrike Falcon API credentials ([see API Credentials](Credentials))
 
 ## Install using uv
 
@@ -34,4 +35,4 @@ uvx falcon-mcp
 This is the recommended approach for editor integrations.
 
 > [!NOTE]
-> If you just want to interact with falcon-mcp via an agent chat interface rather than running the server yourself, see the [Deployment](deployment/Docker/) options.
+> If you just want to interact with falcon-mcp via an agent chat interface rather than running the server yourself, see the [Deployment](Docker) options.

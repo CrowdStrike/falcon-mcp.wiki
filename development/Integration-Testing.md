@@ -1,5 +1,6 @@
 <!-- meta:title Integration Testing -->
 <!-- meta:description Running integration tests with real CrowdStrike API calls. -->
+<!-- meta:section development -->
 <!-- meta:link-base /falcon-mcp/ -->
 
 Integration tests make real API calls to validate that modules work correctly against the live Falcon platform. They catch issues that mocked unit tests cannot detect.
@@ -113,4 +114,4 @@ class TestMyModuleIntegration(BaseIntegrationTest):
 | Tests not running | Add `--run-integration` flag |
 | Authentication failures | Verify `FALCON_CLIENT_ID`, `FALCON_CLIENT_SECRET`, and `FALCON_BASE_URL` |
 | Empty results | Your tenant may lack the required data; check filter parameters |
-| 403 errors | API client missing required scopes — see [Credentials](getting-started/Credentials/) |
+| 403 errors | API client missing required scopes — see [Credentials](Credentials) |

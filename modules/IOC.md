@@ -1,5 +1,6 @@
 <!-- meta:title IOC -->
 <!-- meta:description Search, create, and remove custom indicators of compromise. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Search, create, and remove custom indicators of compromise.

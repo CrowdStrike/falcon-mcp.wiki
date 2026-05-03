@@ -1,5 +1,6 @@
 <!-- meta:title Quick Start -->
 <!-- meta:description Get up and running with the Falcon MCP Server in 5 minutes. -->
+<!-- meta:section getting-started -->
 <!-- meta:link-base /falcon-mcp/ -->
 
 This guide gets you from zero to a working Falcon MCP Server connection in 5 minutes.
@@ -68,6 +69,6 @@ You should see all 16 modules listed.
 
 ## Next Steps
 
-- [CLI Commands](usage/CLI/) — all command-line options
-- [Editor Integration](usage/Editor-Integration/) — full config examples for popular clients
-- [Module Overview](modules/Overview/) — explore available tools
+- [CLI Commands](CLI) — all command-line options
+- [Editor Integration](Editor-Integration) — full config examples for popular clients
+- [Module Overview](Overview) — explore available tools

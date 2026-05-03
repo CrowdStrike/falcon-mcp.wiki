@@ -1,5 +1,6 @@
 <!-- meta:title API Credentials -->
 <!-- meta:description Create and configure CrowdStrike API credentials for the Falcon MCP Server. -->
+<!-- meta:section getting-started -->
 
 Before using the Falcon MCP Server, you need to create API credentials in your CrowdStrike console.
 
@@ -20,7 +21,7 @@ Before using the Falcon MCP Server, you need to create API credentials in your C
 
 | Module | Required API Scopes | Purpose |
 |--------|-------------------|---------|
-| **Cloud Security** | `Falcon Container Image:read`, `Cloud Security API Assets:Read` | Kubernetes containers, image vulnerabilities, and CSPM asset inventory |
+| **Cloud Security** | `Falcon Container Image:read`, `Cloud Security API Assets:read` | Kubernetes containers, image vulnerabilities, and CSPM asset inventory |
 | **Core** | _No additional scopes_ | Basic connectivity and system information |
 | **Custom IOA** | `Custom IOA Rules:read`, `Custom IOA Rules:write` | Create and manage Custom IOA behavioral detection rules |
 | **Detections** | `Alerts:read` | Find and analyze detections |

@@ -1,5 +1,6 @@
 <!-- meta:title Sensor Usage -->
 <!-- meta:description Access and analyze sensor usage data. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Access and analyze sensor usage data.

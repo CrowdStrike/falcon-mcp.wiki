@@ -1,5 +1,6 @@
 <!-- meta:title Module Development -->
 <!-- meta:description Step-by-step guide for implementing new Falcon MCP modules. -->
+<!-- meta:section development -->
 
 This guide covers implementing new modules for the Falcon MCP Server.
 

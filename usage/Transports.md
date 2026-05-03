@@ -1,5 +1,6 @@
 <!-- meta:title Transport Methods -->
 <!-- meta:description The three transport methods supported by the Falcon MCP Server. -->
+<!-- meta:section usage -->
 
 The Falcon MCP Server supports three transport methods. Choose based on your deployment scenario.
 

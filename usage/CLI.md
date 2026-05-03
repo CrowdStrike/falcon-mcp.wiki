@@ -1,5 +1,6 @@
 <!-- meta:title CLI Commands -->
 <!-- meta:description Command-line options for running the Falcon MCP Server. -->
+<!-- meta:section usage -->
 
 ## Basic Usage
 

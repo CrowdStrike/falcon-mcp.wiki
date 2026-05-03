@@ -1,5 +1,6 @@
 <!-- meta:title Custom IOA -->
 <!-- meta:description Create and manage Custom IOA behavioral detection rules and rule groups. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Create and manage Custom IOA behavioral detection rules and rule groups.

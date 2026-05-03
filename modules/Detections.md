@@ -1,5 +1,6 @@
 <!-- meta:title Detections -->
 <!-- meta:description Find and analyze detections to understand malicious activity in your environment. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Find and analyze detections to understand malicious activity in your environment.

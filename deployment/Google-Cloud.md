@@ -1,5 +1,6 @@
 <!-- meta:title Google Cloud -->
 <!-- meta:description Deploy the Falcon MCP Server on Google Cloud Run or Vertex AI Agent Engine. -->
+<!-- meta:section deployment -->
 
 This guide covers deploying the Falcon MCP Server with the prebuilt Google ADK-based agent to Cloud Run or Vertex AI Agent Engine.
 

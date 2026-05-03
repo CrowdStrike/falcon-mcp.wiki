@@ -1,5 +1,6 @@
 <!-- meta:title Discover -->
 <!-- meta:description Search and analyze application inventory and unmanaged assets across your environment. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Search and analyze application inventory and unmanaged assets across your environment.

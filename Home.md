@@ -17,16 +17,16 @@ This gives tools like Claude Desktop, VS Code, Gemini CLI, and custom agents dir
 <!-- component:card-grid -->
 | Title | Description |
 |-------|-------------|
-| [Investigate Threats](modules/Detections/) | Search detections by severity, time range, hostname, or MITRE ATT&CK technique. |
-| [Analyze Incidents](modules/Incidents/) | Retrieve incident details, correlate behaviors, and assess CrowdScores. |
-| [Query Your Fleet](modules/Hosts/) | Find hosts by platform, sensor version, network segment, or containment status. |
-| [Hunt Vulnerabilities](modules/Spotlight/) | Pull Spotlight CVE data with ExPRT ratings and remediation priorities. |
-| [Research Adversaries](modules/Intel/) | Look up threat actors, indicators, and intelligence reports. |
-| [Monitor Cloud Posture](modules/Cloud/) | Search CSPM assets, container images, and Kubernetes workloads. |
-| [Assess Identity Risk](modules/Identity-Protection/) | Investigate entities, analyze timelines, and map relationships. |
-| [Execute CQL Queries](modules/NGSIEM/) | Run searches against CrowdStrike Next-Gen SIEM. |
-| [Manage IOCs](modules/IOC/) | Search, create, and remove custom indicators of compromise. |
-| [Audit Firewall Rules](modules/Firewall/) | Search and manage Falcon firewall rule groups. |
+| [Investigate Threats](Detections) | Search detections by severity, time range, hostname, or MITRE ATT&CK technique. |
+| [Analyze Incidents](Incidents) | Retrieve incident details, correlate behaviors, and assess CrowdScores. |
+| [Query Your Fleet](Hosts) | Find hosts by platform, sensor version, network segment, or containment status. |
+| [Hunt Vulnerabilities](Spotlight) | Pull Spotlight CVE data with ExPRT ratings and remediation priorities. |
+| [Research Adversaries](Intel) | Look up threat actors, indicators, and intelligence reports. |
+| [Monitor Cloud Posture](Cloud) | Search CSPM assets, container images, and Kubernetes workloads. |
+| [Assess Identity Risk](Identity-Protection) | Investigate entities, analyze timelines, and map relationships. |
+| [Execute CQL Queries](NGSIEM) | Run searches against CrowdStrike Next-Gen SIEM. |
+| [Manage IOCs](IOC) | Search, create, and remove custom indicators of compromise. |
+| [Audit Firewall Rules](Firewall) | Search and manage Falcon firewall rule groups. |
 <!-- /component:card-grid -->
 
 ## Quick Start
@@ -75,11 +75,11 @@ FALCON_BASE_URL=https://api.crowdstrike.com
 
 ## Go Deeper
 
-- [Installation](getting-started/Installation/)
-- [API Credentials](getting-started/Credentials/)
-- [Configuration](getting-started/Configuration/)
-- [Available Modules](modules/Overview/)
-- [Transport Methods](usage/Transports/)
-- [Editor Integration](usage/Editor-Integration/)
-- [Flight Control (MSSP)](usage/Flight-Control/)
+- [Installation](Installation)
+- [API Credentials](Credentials)
+- [Configuration](Configuration)
+- [Available Modules](Overview)
+- [Transport Methods](Transports)
+- [Editor Integration](Editor-Integration)
+- [Flight Control (MSSP)](Flight-Control)
 - [View on GitHub](https://github.com/CrowdStrike/falcon-mcp)

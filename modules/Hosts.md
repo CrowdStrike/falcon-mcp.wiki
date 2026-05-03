@@ -1,5 +1,6 @@
 <!-- meta:title Hosts -->
 <!-- meta:description Manage and query host/device information across your CrowdStrike environment. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Manage and query host/device information across your CrowdStrike environment.

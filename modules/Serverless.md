@@ -1,5 +1,6 @@
 <!-- meta:title Serverless -->
 <!-- meta:description Search for vulnerabilities in serverless functions across cloud providers. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Search for vulnerabilities in serverless functions across cloud providers.

@@ -1,5 +1,6 @@
 <!-- meta:title Configuration -->
 <!-- meta:description Configure environment variables and settings for the Falcon MCP Server. -->
+<!-- meta:section getting-started -->
 
 ## Environment Variables
 

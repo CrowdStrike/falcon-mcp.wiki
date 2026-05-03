@@ -1,5 +1,6 @@
 <!-- meta:title Cloud Security -->
 <!-- meta:description Find and analyze Kubernetes containers, container image vulnerabilities, and CSPM cloud asset inventory. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Find and analyze Kubernetes containers, container image vulnerabilities, and CSPM cloud asset inventory.

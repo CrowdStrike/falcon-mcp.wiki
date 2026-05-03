@@ -1,5 +1,6 @@
 <!-- meta:title Basic Usage -->
 <!-- meta:description Python code examples for using the Falcon MCP Server programmatically. -->
+<!-- meta:section examples -->
 
 These examples show how to run the Falcon MCP Server programmatically using the Python API.
 

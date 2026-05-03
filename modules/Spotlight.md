@@ -1,5 +1,6 @@
 <!-- meta:title Spotlight -->
 <!-- meta:description Manage and analyze vulnerability data and security assessments. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Manage and analyze vulnerability data and security assessments.

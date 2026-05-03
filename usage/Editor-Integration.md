@@ -1,5 +1,6 @@
 <!-- meta:title Editor Integration -->
 <!-- meta:description Configure the Falcon MCP Server in popular MCP-compatible editors and assistants. -->
+<!-- meta:section usage -->
 
 The Falcon MCP Server works with any MCP-compatible editor or AI assistant. Below are configuration examples for popular clients.
 

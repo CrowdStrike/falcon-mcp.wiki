@@ -1,5 +1,6 @@
 <!-- meta:title Incidents -->
 <!-- meta:description Analyze security incidents, behaviors, and coordinated activities. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Analyze security incidents, behaviors, and coordinated activities.

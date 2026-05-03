@@ -1,5 +1,6 @@
 <!-- meta:title Intel -->
 <!-- meta:description Research threat actors, IOCs, and intelligence reports. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Research threat actors, IOCs, and intelligence reports.

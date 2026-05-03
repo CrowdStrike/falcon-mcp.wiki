@@ -1,5 +1,6 @@
 <!-- meta:title Resource Development -->
 <!-- meta:description How to implement and register MCP resources in the Falcon MCP Server. -->
+<!-- meta:section development -->
 
 Resources provide documentation and context to AI assistants without requiring a tool call. They are particularly useful for FQL (Falcon Query Language) guides that help AI assistants construct accurate queries.
 

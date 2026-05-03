@@ -1,5 +1,6 @@
 <!-- meta:title Identity Protection -->
 <!-- meta:description Comprehensive entity investigation and identity protection analysis. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Comprehensive entity investigation and identity protection analysis.

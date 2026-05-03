@@ -1,5 +1,6 @@
 <!-- meta:title Scheduled Reports -->
 <!-- meta:description Manage scheduled reports and searches, run on demand, and download results. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Manage scheduled reports and searches, run on demand, and download results.

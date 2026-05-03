@@ -1,5 +1,6 @@
 <!-- meta:title NGSIEM -->
 <!-- meta:description Execute CQL queries against CrowdStrike Next-Gen SIEM. -->
+<!-- meta:section modules -->
 <!-- frontmatter:sidebar order:10 -->
 
 Execute CQL queries against CrowdStrike Next-Gen SIEM.

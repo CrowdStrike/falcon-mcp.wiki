@@ -1,5 +1,6 @@
 <!-- meta:title Contributing -->
 <!-- meta:description How to contribute to the Falcon MCP Server project. -->
+<!-- meta:section development -->
 
 Thank you for your interest in contributing to the Falcon MCP Server! This guide covers the contribution workflow, commit standards, and how to get help.
 
