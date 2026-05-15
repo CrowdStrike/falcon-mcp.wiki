@@ -4,13 +4,9 @@
 <!-- frontmatter:overview sidebar label:"Overview" -->
 <!-- meta:link-base /falcon-mcp/ -->
 
-<!-- layout:split-section image:"/images/liminal-close-up.png" -->
-
 The Falcon MCP connects AI assistants to the CrowdStrike Falcon platform through the [Model Context Protocol](https://modelcontextprotocol.io)<!-- link:external -->.
 
 This gives tools like Claude Desktop, VS Code, Gemini CLI, and custom agents direct access to your Falcon environment - enabling AI-powered threat investigation, detection triage, and security operations.
-
-<!-- /layout:split-section -->
 
 ## What Can Your AI Do with Falcon?
 
