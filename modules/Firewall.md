@@ -7,8 +7,8 @@ Search and manage Falcon firewall rules and rule groups.
 
 ## API Scopes
 
-- `Firewall Management:read`
-- `Firewall Management:write`
+- `Firewall Management: READ`
+- `Firewall Management: WRITE`
 
 ## Tools
 
@@ -17,7 +17,7 @@ Search and manage Falcon firewall rules and rule groups.
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Firewall Management:write`
+**Required scopes:** `Firewall Management: WRITE`
 
 Create a firewall rule group.
 
@@ -30,7 +30,7 @@ Create a firewall rule group.
 > [!CAUTION]
 > This tool performs destructive operations.
 
-**Required scopes:** `Firewall Management:write`
+**Required scopes:** `Firewall Management: WRITE`
 
 Delete firewall rule groups by ID.
 
@@ -40,7 +40,7 @@ Delete firewall rule groups by ID.
 
 ### `falcon_search_firewall_policy_rules`
 
-**Required scopes:** `Firewall Management:read`
+**Required scopes:** `Firewall Management: READ`
 
 Search firewall rules in a specific policy container and return full rule details.
 
@@ -50,7 +50,7 @@ Search firewall rules in a specific policy container and return full rule detail
 
 ### `falcon_search_firewall_rule_groups`
 
-**Required scopes:** `Firewall Management:read`
+**Required scopes:** `Firewall Management: READ`
 
 Search firewall rule groups and return full rule group details.
 
@@ -60,7 +60,7 @@ Search firewall rule groups and return full rule group details.
 
 ### `falcon_search_firewall_rules`
 
-**Required scopes:** `Firewall Management:read`
+**Required scopes:** `Firewall Management: READ`
 
 Search firewall rules and return full rule details.
 

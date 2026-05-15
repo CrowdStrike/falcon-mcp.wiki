@@ -7,13 +7,13 @@ Manage and query host/device information across your CrowdStrike environment.
 
 ## API Scopes
 
-- `Hosts:read`
+- `Hosts: READ`
 
 ## Tools
 
 ### `falcon_get_host_details`
 
-**Required scopes:** `Hosts:read`
+**Required scopes:** `Hosts: READ`
 
 Retrieve detailed information for specified host device IDs.
 
@@ -27,7 +27,7 @@ For searching/discovering hosts, use the `falcon_search_hosts` tool instead.
 
 ### `falcon_search_hosts`
 
-**Required scopes:** `Hosts:read`
+**Required scopes:** `Hosts: READ`
 
 Search for hosts in your CrowdStrike environment.
 

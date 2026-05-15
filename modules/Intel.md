@@ -7,15 +7,15 @@ Research threat actors, IOCs, and intelligence reports.
 
 ## API Scopes
 
-- `Actors (Falcon Intelligence):read`
-- `Indicators (Falcon Intelligence):read`
-- `Reports (Falcon Intelligence):read`
+- `Actors (Falcon Intelligence): READ`
+- `Indicators (Falcon Intelligence): READ`
+- `Reports (Falcon Intelligence): READ`
 
 ## Tools
 
 ### `falcon_get_mitre_report`
 
-**Required scopes:** `Actors (Falcon Intelligence):read`
+**Required scopes:** `Actors (Falcon Intelligence): READ`
 
 Generate MITRE ATT&CK report for a given threat actor.
 
@@ -32,19 +32,19 @@ Args:
 
 ### `falcon_query_actor_entities`
 
-**Required scopes:** `Actors (Falcon Intelligence):read`
+**Required scopes:** `Actors (Falcon Intelligence): READ`
 
 Research threat actors and adversary groups tracked by CrowdStrike intelligence.
 
 ### `falcon_query_indicator_entities`
 
-**Required scopes:** `Indicators (Falcon Intelligence):read`
+**Required scopes:** `Indicators (Falcon Intelligence): READ`
 
 Search for threat indicators and indicators of compromise (IOCs) from CrowdStrike intelligence.
 
 ### `falcon_query_report_entities`
 
-**Required scopes:** `Reports (Falcon Intelligence):read`
+**Required scopes:** `Reports (Falcon Intelligence): READ`
 
 Access CrowdStrike intelligence publications and threat reports.
 

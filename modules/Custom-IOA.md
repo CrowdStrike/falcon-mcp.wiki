@@ -7,8 +7,8 @@ Create and manage Custom IOA behavioral detection rules and rule groups.
 
 ## API Scopes
 
-- `Custom IOA Rules:read`
-- `Custom IOA Rules:write`
+- `Custom IOA Rules: READ`
+- `Custom IOA Rules: WRITE`
 
 ## Tools
 
@@ -17,7 +17,7 @@ Create and manage Custom IOA behavioral detection rules and rule groups.
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Create a new Custom IOA behavioral detection rule within a rule group.
 
@@ -39,7 +39,7 @@ against (e.g., process names, file paths, command line patterns using regex).
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Create a new Custom IOA rule group.
 
@@ -58,7 +58,7 @@ Use `falcon_get_ioa_platforms` to see available platform values.
 > [!CAUTION]
 > This tool performs destructive operations.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Delete Custom IOA rule groups by ID.
 
@@ -74,7 +74,7 @@ Use `falcon_search_ioa_rule_groups` to find rule group IDs.
 > [!CAUTION]
 > This tool performs destructive operations.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Delete Custom IOA behavioral detection rules from a rule group.
 
@@ -87,7 +87,7 @@ the individual rule IDs (instance IDs) to delete.
 
 ### `falcon_get_ioa_platforms`
 
-**Required scopes:** `Custom IOA Rules:read`
+**Required scopes:** `Custom IOA Rules: READ`
 
 Get all available platforms for Custom IOA rule groups.
 
@@ -100,7 +100,7 @@ Use this to discover valid platform values before creating a rule group.
 
 ### `falcon_get_ioa_rule_types`
 
-**Required scopes:** `Custom IOA Rules:read`
+**Required scopes:** `Custom IOA Rules: READ`
 
 Get all available Custom IOA rule types.
 
@@ -117,7 +117,7 @@ Network Connection, File Creation).
 
 ### `falcon_search_ioa_rule_groups`
 
-**Required scopes:** `Custom IOA Rules:read`
+**Required scopes:** `Custom IOA Rules: READ`
 
 Search Custom IOA rule groups and return full rule group details including their rules.
 
@@ -133,7 +133,7 @@ associated with a specific platform (windows, mac, or linux).
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Update an existing Custom IOA behavioral detection rule.
 
@@ -150,7 +150,7 @@ retrieve the current version and instance ID.
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Custom IOA Rules:write`
+**Required scopes:** `Custom IOA Rules: WRITE`
 
 Update an existing Custom IOA rule group.
 

@@ -7,13 +7,13 @@ Manage and analyze vulnerability data and security assessments.
 
 ## API Scopes
 
-- `Vulnerabilities:read`
+- `Vulnerabilities: READ`
 
 ## Tools
 
 ### `falcon_search_vulnerabilities`
 
-**Required scopes:** `Vulnerabilities:read`
+**Required scopes:** `Vulnerabilities: READ`
 
 Search for vulnerabilities in your CrowdStrike environment.
 

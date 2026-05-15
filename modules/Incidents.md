@@ -7,13 +7,13 @@ Analyze security incidents, behaviors, and coordinated activities.
 
 ## API Scopes
 
-- `Incidents:read`
+- `Incidents: READ`
 
 ## Tools
 
 ### `falcon_get_behavior_details`
 
-**Required scopes:** `Incidents:read`
+**Required scopes:** `Incidents: READ`
 
 Get detailed behavior information to understand attack techniques and tactics.
 
@@ -26,7 +26,7 @@ For searching behaviors based on criteria, use the `falcon_search_behaviors` too
 
 ### `falcon_get_incident_details`
 
-**Required scopes:** `Incidents:read`
+**Required scopes:** `Incidents: READ`
 
 Get comprehensive incident details to understand attack patterns and coordinated activities.
 
@@ -40,7 +40,7 @@ For searching/discovering incidents, use the `falcon_search_incidents` tool inst
 
 ### `falcon_search_behaviors`
 
-**Required scopes:** `Incidents:read`
+**Required scopes:** `Incidents: READ`
 
 Find and analyze behaviors to understand suspicious activity in your environment.
 
@@ -53,7 +53,7 @@ For retrieving details of known behavior IDs, use falcon_get_behavior_details in
 
 ### `falcon_search_incidents`
 
-**Required scopes:** `Incidents:read`
+**Required scopes:** `Incidents: READ`
 
 Find and analyze security incidents to understand coordinated activity in your environment.
 
@@ -64,7 +64,7 @@ Find and analyze security incidents to understand coordinated activity in your e
 
 ### `falcon_show_crowd_score`
 
-**Required scopes:** `Incidents:read`
+**Required scopes:** `Incidents: READ`
 
 View calculated CrowdScores and security posture metrics for your environment.
 

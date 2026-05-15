@@ -7,13 +7,13 @@ Access and analyze sensor usage data.
 
 ## API Scopes
 
-- `Sensor Usage:read`
+- `Sensor Usage: READ`
 
 ## Tools
 
 ### `falcon_search_sensor_usage`
 
-**Required scopes:** `Sensor Usage:read`
+**Required scopes:** `Sensor Usage: READ`
 
 Search for sensor usage data in your CrowdStrike environment.
 

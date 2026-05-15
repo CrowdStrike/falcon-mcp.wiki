@@ -7,14 +7,14 @@ Find and analyze Kubernetes containers, container image vulnerabilities, and CSP
 
 ## API Scopes
 
-- `Cloud Security API Assets:read`
-- `Falcon Container Image:read`
+- `Cloud Security API Assets: READ`
+- `Falcon Container Image: READ`
 
 ## Tools
 
 ### `falcon_count_kubernetes_containers`
 
-**Required scopes:** `Falcon Container Image:read`
+**Required scopes:** `Falcon Container Image: READ`
 
 Count kubernetes containers in your CrowdStrike Kubernetes & Containers Inventory
 
@@ -24,7 +24,7 @@ Count kubernetes containers in your CrowdStrike Kubernetes & Containers Inventor
 
 ### `falcon_search_cspm_assets`
 
-**Required scopes:** `Cloud Security API Assets:read`
+**Required scopes:** `Cloud Security API Assets: READ`
 
 Search for cloud assets in your CrowdStrike CSPM Asset Inventory.
 
@@ -43,7 +43,7 @@ managed by CrowdStrike CSPM. Supports comprehensive FQL filtering including:
 
 ### `falcon_search_images_vulnerabilities`
 
-**Required scopes:** `Falcon Container Image:read`
+**Required scopes:** `Falcon Container Image: READ`
 
 Search for images vulnerabilities in your CrowdStrike Image Assessments
 
@@ -53,7 +53,7 @@ Search for images vulnerabilities in your CrowdStrike Image Assessments
 
 ### `falcon_search_kubernetes_containers`
 
-**Required scopes:** `Falcon Container Image:read`
+**Required scopes:** `Falcon Container Image: READ`
 
 Search for kubernetes containers in your CrowdStrike Kubernetes & Containers Inventory
 

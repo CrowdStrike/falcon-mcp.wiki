@@ -7,14 +7,14 @@ Execute CQL queries against CrowdStrike Next-Gen SIEM.
 
 ## API Scopes
 
-- `NGSIEM:read`
-- `NGSIEM:write`
+- `NGSIEM: READ`
+- `NGSIEM: WRITE`
 
 ## Tools
 
 ### `falcon_search_ngsiem`
 
-**Required scopes:** `NGSIEM:read`, `NGSIEM:write`
+**Required scopes:** `NGSIEM: READ`, `NGSIEM: WRITE`
 
 Execute a CQL query against CrowdStrike Next-Gen SIEM.
 

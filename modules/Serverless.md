@@ -7,13 +7,13 @@ Search for vulnerabilities in serverless functions across cloud providers.
 
 ## API Scopes
 
-- `Falcon Container Image:read`
+- `Falcon Container Image: READ`
 
 ## Tools
 
 ### `falcon_search_serverless_vulnerabilities`
 
-**Required scopes:** `Falcon Container Image:read`
+**Required scopes:** `Falcon Container Image: READ`
 
 Search for vulnerabilities in your serverless functions across all cloud service providers.
 

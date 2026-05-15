@@ -7,13 +7,13 @@ Find and analyze detections to understand malicious activity in your environment
 
 ## API Scopes
 
-- `Alerts:read`
+- `Alerts: READ`
 
 ## Tools
 
 ### `falcon_get_detection_details`
 
-**Required scopes:** `Alerts:read`
+**Required scopes:** `Alerts: READ`
 
 Retrieve details for detection IDs you already have.
 
@@ -26,7 +26,7 @@ by criteria (severity, status, hostname, etc.), use `falcon_search_detections`.
 
 ### `falcon_search_detections`
 
-**Required scopes:** `Alerts:read`
+**Required scopes:** `Alerts: READ`
 
 Find detections by criteria and return their complete details.
 

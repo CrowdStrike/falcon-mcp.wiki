@@ -7,13 +7,13 @@ Manage scheduled reports and searches, run on demand, and download results.
 
 ## API Scopes
 
-- `Scheduled Reports:read`
+- `Scheduled Reports: READ`
 
 ## Tools
 
 ### `falcon_download_report_execution`
 
-**Required scopes:** `Scheduled Reports:read`
+**Required scopes:** `Scheduled Reports: READ`
 
 Download generated report results.
 
@@ -39,7 +39,7 @@ before attempting to download.
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `Scheduled Reports:read`
+**Required scopes:** `Scheduled Reports: READ`
 
 Launch a scheduled report on demand.
 
@@ -59,7 +59,7 @@ Note: The report will run with the same parameters as defined in the entity conf
 
 ### `falcon_search_report_executions`
 
-**Required scopes:** `Scheduled Reports:read`
+**Required scopes:** `Scheduled Reports: READ`
 
 Search for scheduled report/search executions in your CrowdStrike environment.
 
@@ -87,7 +87,7 @@ Examples:
 
 ### `falcon_search_scheduled_reports`
 
-**Required scopes:** `Scheduled Reports:read`
+**Required scopes:** `Scheduled Reports: READ`
 
 Search for scheduled reports and searches in your CrowdStrike environment.
 

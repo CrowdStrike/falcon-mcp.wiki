@@ -7,13 +7,13 @@ Search and analyze application inventory and unmanaged assets across your enviro
 
 ## API Scopes
 
-- `Assets:read`
+- `Assets: READ`
 
 ## Tools
 
 ### `falcon_search_applications`
 
-**Required scopes:** `Assets:read`
+**Required scopes:** `Assets: READ`
 
 Search for applications in your CrowdStrike environment.
 
@@ -23,7 +23,7 @@ Search for applications in your CrowdStrike environment.
 
 ### `falcon_search_unmanaged_assets`
 
-**Required scopes:** `Assets:read`
+**Required scopes:** `Assets: READ`
 
 Search for unmanaged assets (hosts) in your CrowdStrike environment.
 

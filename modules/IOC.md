@@ -7,8 +7,8 @@ Search, create, and remove custom indicators of compromise.
 
 ## API Scopes
 
-- `IOC Management:read`
-- `IOC Management:write`
+- `IOC Management: READ`
+- `IOC Management: WRITE`
 
 ## Tools
 
@@ -17,7 +17,7 @@ Search, create, and remove custom indicators of compromise.
 > [!NOTE]
 > This tool modifies data.
 
-**Required scopes:** `IOC Management:write`
+**Required scopes:** `IOC Management: WRITE`
 
 Create one or more custom IOCs.
 
@@ -31,7 +31,7 @@ Create one or more custom IOCs.
 > [!CAUTION]
 > This tool performs destructive operations.
 
-**Required scopes:** `IOC Management:write`
+**Required scopes:** `IOC Management: WRITE`
 
 Remove custom IOCs by IDs or FQL filter.
 
@@ -42,7 +42,7 @@ Remove custom IOCs by IDs or FQL filter.
 
 ### `falcon_search_iocs`
 
-**Required scopes:** `IOC Management:read`
+**Required scopes:** `IOC Management: READ`
 
 Search custom IOCs and return full IOC details.
 

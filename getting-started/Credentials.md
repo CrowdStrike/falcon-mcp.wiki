@@ -21,22 +21,22 @@ Before using the Falcon MCP Server, you need to create API credentials in your C
 
 | Module | Required API Scopes | Purpose |
 |--------|-------------------|---------|
-| **Cloud Security** | `Falcon Container Image:read`, `Cloud Security API Assets:read` | Kubernetes containers, image vulnerabilities, and CSPM asset inventory |
+| **Cloud Security** | `Falcon Container Image: READ`, `Cloud Security API Assets: READ` | Kubernetes containers, image vulnerabilities, and CSPM asset inventory |
 | **Core** | _No additional scopes_ | Basic connectivity and system information |
-| **Custom IOA** | `Custom IOA Rules:read`, `Custom IOA Rules:write` | Create and manage Custom IOA behavioral detection rules |
-| **Detections** | `Alerts:read` | Find and analyze detections |
-| **Discover** | `Assets:read` | Search application inventory |
-| **Hosts** | `Hosts:read` | Manage and query host/device information |
-| **Identity Protection** | `Identity Protection Entities:read`, `Identity Protection Timeline:read`, `Identity Protection Detections:read`, `Identity Protection Assessment:read`, `Identity Protection GraphQL:write` | Entity investigation and identity protection |
-| **Incidents** | `Incidents:read` | Analyze security incidents |
-| **NGSIEM** | `NGSIEM:read`, `NGSIEM:write` | Execute CQL queries against Next-Gen SIEM |
-| **Intel** | `Actors (Falcon Intelligence):read`, `Indicators (Falcon Intelligence):read`, `Reports (Falcon Intelligence):read` | Threat actors, IOCs, and intelligence reports |
-| **IOC** | `IOC Management:read`, `IOC Management:write` | Search, create, and remove custom IOCs |
-| **Firewall Management** | `Firewall Management:read`, `Firewall Management:write` | Search and manage firewall rules |
-| **Scheduled Reports** | `Scheduled Reports:read` | Manage and download scheduled reports |
-| **Sensor Usage** | `Sensor Usage:read` | Sensor usage data |
-| **Serverless** | `Falcon Container Image:read` | Serverless function vulnerabilities |
-| **Spotlight** | `Vulnerabilities:read` | Vulnerability data and assessments |
+| **Custom IOA** | `Custom IOA Rules: READ`, `Custom IOA Rules: WRITE` | Create and manage Custom IOA behavioral detection rules |
+| **Detections** | `Alerts: READ` | Find and analyze detections |
+| **Discover** | `Assets: READ` | Search application inventory |
+| **Hosts** | `Hosts: READ` | Manage and query host/device information |
+| **Identity Protection** | `Identity Protection Entities: READ`, `Identity Protection Timeline: READ`, `Identity Protection Detections: READ`, `Identity Protection Assessment: READ`, `Identity Protection GraphQL: WRITE` | Entity investigation and identity protection |
+| **Incidents** | `Incidents: READ` | Analyze security incidents |
+| **NGSIEM** | `NGSIEM: READ`, `NGSIEM: WRITE` | Execute CQL queries against Next-Gen SIEM |
+| **Intel** | `Actors (Falcon Intelligence): READ`, `Indicators (Falcon Intelligence): READ`, `Reports (Falcon Intelligence): READ` | Threat actors, IOCs, and intelligence reports |
+| **IOC** | `IOC Management: READ`, `IOC Management: WRITE` | Search, create, and remove custom IOCs |
+| **Firewall Management** | `Firewall Management: READ`, `Firewall Management: WRITE` | Search and manage firewall rules |
+| **Scheduled Reports** | `Scheduled Reports: READ` | Manage and download scheduled reports |
+| **Sensor Usage** | `Sensor Usage: READ` | Sensor usage data |
+| **Serverless** | `Falcon Container Image: READ` | Serverless function vulnerabilities |
+| **Spotlight** | `Vulnerabilities: READ` | Vulnerability data and assessments |
 
 ## API Region URLs
 
